@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these certificates."
+title: "The maximum mixed-unitary rank at Choi rank five is nineteen"
+version: "v03a"
+authors:
+  - family-names: "Nicolas"
+    given-names: "Jérôme"
+    orcid: "https://orcid.org/0009-0000-8574-8103"
+repository-code: "https://github.com/JeromeNicolas2026/mixed-unitary-rank-five"
+preferred-citation:
+  type: unpublished
+  title: "The maximum mixed-unitary rank at Choi rank five is nineteen"
+  authors:
+    - family-names: "Nicolas"
+      given-names: "Jérôme"
+      orcid: "https://orcid.org/0009-0000-8574-8103"
+  year: 2026
+  version: "v03a"
+  url: "https://github.com/JeromeNicolas2026/mixed-unitary-rank-five"

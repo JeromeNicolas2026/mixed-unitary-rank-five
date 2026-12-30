@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+paper/*.aux
+paper/*.out
+paper/*.toc
+paper/*.log
+paper/*.synctex.gz
