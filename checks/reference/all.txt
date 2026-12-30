@@ -1,0 +1,144 @@
+
+--- verify.py ---
+76 variables, 330 bits, radius 2^-39
+  norm of I-YJ(B) at most [0.02247548 +/- 3.00e-10]
+  ||YF(x)|| / radius at most [0.2605323 +/- 3.97e-8]
+  rowwise inclusion factor at most [0.2635232 +/- 4.56e-8]
+76 variables, 330 bits, radius 2^-190
+  norm of I-YJ(B) at most [7.873738e-48 +/- 2.30e-55]
+  ||YF(x)|| / radius at most [1.546776e-32 +/- 1.56e-39]
+  rowwise inclusion factor at most [1.546776e-32 +/- 1.49e-39]
+  fine box inside the box from the printed table
+  contact 1 with the opposite sign has height in (2.74120, 2.74121)
+  leading principal minors of -H exceed 0.147, 0.037, 0.003 at all 19 contacts
+  19 negative definite Hessians and 114 phase errors below 2^-175
+  level [3.067443262143628147667533644267388402457812 +/- 2.98e-43]
+  19 by 19 determinant of the Hermitian coordinates [-3.60005281701253e-6 +/- 7.65e-22]
+  leading 5 by 5 principal determinant of C [0.0345664347330402 +/- 2.95e-17]
+  phase determinant for first 5 contacts [-0.0564391333666367 +/- 3.16e-17] + [0.0918958382462035 +/- 2.26e-17]j
+  canonical 19 by 19 determinant [-0.895379985870298 +/- 4.02e-16]
+Global certificate, 80 bits
+  31 uniqueness boxes confirmed for 19 contacts
+  all 31 scaled contraction bounds are below 0.66 without subdivision
+  gauge 4, sign -1  R=7202 V=25886 G=13679 C=32 split=29223
+  gauge 4, sign +1  R=6013 V=11993 G=324 C=0 split=754
+  gauge 5, sign -1  R=7043 V=27580 G=13944 C=20 split=31011
+  gauge 5, sign +1  R=5818 V=12176 G=369 C=8 split=795
+  gauge 6, sign -1  R=8421 V=44285 G=16232 C=23 split=51385
+  gauge 6, sign +1  R=6302 V=12531 G=179 C=0 split=1436
+  334664 nodes, 220060 original leaves
+  220060 original leaves proved, 252 required subdivision
+  220312 terminal boxes after refinement, R=40799 V=137228 G=42202 C=83
+VERIFIED: exactly 19 maximizers with independent matrices.
+
+--- build.py ---
+Newton 0 residual 1.65e-14
+Newton 1 residual 2.50e-18
+Newton 2 residual 1.11e-34
+Newton 3 residual 7.04e-61
+Newton 4 residual 5.11e-108
+114-variable Krawczyk test at 360 bits, radius 2^-200
+  norm bound [1.291232e-51 +/- 3.39e-58] rowwise inclusion factor [1.187379e-39 +/- 2.18e-46]
+  determinant omitting constant [-2.7465273047 +/- 1.62e-11]
+  determinant omitting cos12    [-0.21758104494 +/- 4.62e-12]
+  determinant omitting cos13    [0.27420654337 +/- 2.63e-12]
+  determinant omitting cos14    [0.17657737109 +/- 2.61e-12]
+  determinant omitting cos15    [0.0037041842979 +/- 2.02e-14]
+  determinant omitting cos23    [-0.27464792983 +/- 4.75e-13]
+  determinant omitting cos24    [0.0012329176477 +/- 4.42e-15]
+  determinant omitting cos25    [0.17066124777 +/- 3.58e-12]
+  determinant omitting cos34    [0.18223532722 +/- 2.76e-12]
+  determinant omitting cos35    [-0.18654323383 +/- 4.84e-12]
+  determinant omitting sin12    [-0.18414809967 +/- 3.58e-12]
+  determinant omitting sin13    [-0.39006166258 +/- 4.28e-12]
+  determinant omitting sin14    [0.13468747272 +/- 2.31e-12]
+  determinant omitting sin15    [-0.54079303288 +/- 4.45e-12]
+  determinant omitting sin23    [-0.39306493770 +/- 3.41e-12]
+  determinant omitting sin24    [0.53846274654 +/- 4.90e-12]
+  determinant omitting sin25    [-0.13261922898 +/- 7.11e-13]
+  determinant omitting sin34    [-0.13310606505 +/- 1.09e-12]
+  determinant omitting sin35    [-0.12762752306 +/- 1.29e-12]
+  determinant omitting sin45    [-0.89537998587 +/- 2.98e-13]
+  both fine boxes contain the projected 114-variable root
+  20 nonzero maximal minors
+
+--- g++ ---
+
+--- cover ---
+level c0 in [3.0674432621436272, 3.0674432621436289] ; chart threshold R >= 1.0030840816
+contact  1 :  chart 1 tau +1 R=1.016 uniqueness 1.1e-02 9.7e-03 1.1e-02, |f-c0|<=8e-14, |grad|<=8e-14 ;
+contact  2 :  chart 1 tau -1 R=1.097 uniqueness 3.0e-04 2.3e-04 2.3e-04, |f-c0|<=8e-14, |grad|<=8e-14 ;  chart 2 tau -1 R=1.321 uniqueness 1.8e-04 1.0e-04 1.0e-04, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  3 :  chart 2 tau -1 R=2.894 uniqueness 7.6e-05 3.8e-05 4.3e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  4 :  chart 1 tau -1 R=1.251 uniqueness 1.6e-05 1.2e-05 1.1e-05, |f-c0|<=7e-14, |grad|<=7e-14 ;  chart 2 tau -1 R=2.584 uniqueness 1.6e-05 1.0e-05 8.9e-06, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  5 :  chart 1 tau -1 R=2.269 uniqueness 6.8e-05 4.4e-05 4.4e-05, |f-c0|<=7e-14, |grad|<=5e-14 ;  chart 2 tau -1 R=1.603 uniqueness 3.4e-05 1.7e-05 1.7e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  6 :  chart 1 tau -1 R=2.889 uniqueness 7.6e-04 4.3e-04 3.8e-04, |f-c0|<=8e-14, |grad|<=7e-14 ;
+contact  7 :  chart 1 tau -1 R=1.402 uniqueness 3.0e-04 2.0e-04 2.3e-04, |f-c0|<=7e-14, |grad|<=7e-14 ;  chart 2 tau -1 R=1.034 uniqueness 1.7e-04 8.7e-05 8.7e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  8 :  chart 0 tau -1 R=2.434 uniqueness 4.4e-05 1.0e-04 4.4e-05, |f-c0|<=6e-14, |grad|<=5e-14 ;  chart 2 tau -1 R=1.425 uniqueness 1.4e-05 2.9e-05 1.4e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact  9 :  chart 0 tau -1 R=1.292 uniqueness 2.0e-05 3.4e-05 2.0e-05, |f-c0|<=6e-14, |grad|<=6e-14 ;  chart 2 tau -1 R=2.549 uniqueness 1.5e-05 3.4e-05 1.7e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact 10 :  chart 2 tau -1 R=2.913 uniqueness 7.4e-05 1.5e-04 8.5e-05, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact 11 :  chart 0 tau -1 R=1.045 uniqueness 2.7e-04 6.3e-04 3.1e-04, |f-c0|<=6e-14, |grad|<=7e-14 ;  chart 2 tau -1 R=1.363 uniqueness 1.4e-04 2.4e-04 1.4e-04, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact 12 :  chart 0 tau -1 R=1.392 uniqueness 2.7e-04 5.5e-04 3.1e-04, |f-c0|<=6e-14, |grad|<=6e-14 ;  chart 2 tau -1 R=1.023 uniqueness 1.2e-04 1.8e-04 1.4e-04, |f-c0|<=1e-13, |grad|<=1e-13 ;
+contact 13 :  chart 0 tau -1 R=2.914 uniqueness 3.1e-04 6.3e-04 3.1e-04, |f-c0|<=6e-14, |grad|<=6e-14 ;
+contact 14 :  chart 0 tau -1 R=1.321 uniqueness 1.7e-04 1.7e-04 2.9e-04, |f-c0|<=6e-14, |grad|<=6e-14 ;  chart 1 tau -1 R=1.107 uniqueness 1.9e-04 1.4e-04 2.8e-04, |f-c0|<=8e-14, |grad|<=8e-14 ;
+contact 15 :  chart 0 tau -1 R=1.066 uniqueness 1.4e-04 1.6e-04 3.3e-04, |f-c0|<=6e-14, |grad|<=8e-14 ;  chart 1 tau -1 R=1.372 uniqueness 1.9e-04 1.4e-04 2.2e-04, |f-c0|<=7e-14, |grad|<=7e-14 ;
+contact 16 :  chart 1 tau -1 R=2.895 uniqueness 4.3e-04 3.8e-04 7.6e-04, |f-c0|<=8e-14, |grad|<=6e-14 ;
+contact 17 :  chart 0 tau -1 R=1.624 uniqueness 2.7e-05 2.7e-05 5.5e-05, |f-c0|<=6e-14, |grad|<=4e-14 ;  chart 1 tau -1 R=2.250 uniqueness 3.2e-05 3.2e-05 5.6e-05, |f-c0|<=7e-14, |grad|<=5e-14 ;
+contact 18 :  chart 0 tau -1 R=2.439 uniqueness 2.4e-05 2.4e-05 4.8e-05, |f-c0|<=6e-14, |grad|<=4e-14 ;  chart 1 tau -1 R=1.418 uniqueness 1.7e-05 1.5e-05 2.9e-05, |f-c0|<=7e-14, |grad|<=6e-14 ;
+contact 19 :  chart 0 tau -1 R=2.909 uniqueness 2.3e-04 2.0e-04 3.9e-04, |f-c0|<=6e-14, |grad|<=5e-14 ;
+chart 0 tau -1 : 76022 boxes ; R 7202, V 25886, G 13679, C 32, bisections 29223 ; smallest radius 7.6e-06 ; smallest V margin 1.5e-10
+chart 0 tau +1 : 19084 boxes ; R 6013, V 11993, G 324, C 0, bisections 754 ; smallest radius 9.8e-04 ; smallest V margin 8.7e-06
+chart 1 tau -1 : 79598 boxes ; R 7043, V 27580, G 13944, C 20, bisections 31011 ; smallest radius 1.9e-06 ; smallest V margin 4.5e-10
+chart 1 tau +1 : 19166 boxes ; R 5818, V 12176, G 369, C 8, bisections 795 ; smallest radius 3.9e-03 ; smallest V margin 8.2e-06
+chart 2 tau -1 : 120346 boxes ; R 8421, V 44285, G 16232, C 23, bisections 51385 ; smallest radius 1.9e-06 ; smallest V margin 4.2e-11
+chart 2 tau +1 : 20448 boxes ; R 6302, V 12531, G 179, C 0, bisections 1436 ; smallest radius 3.9e-03 ; smallest V margin 9.4e-06
+total 334664 boxes
+Complete candidate trace. Verify independently with verify.py.
+example.json reproduced byte for byte: True
+trace.txt reproduced byte for byte: True
+
+--- verify.py ---
+76 variables, 330 bits, radius 2^-39
+  norm of I-YJ(B) at most [0.02247548 +/- 3.00e-10]
+  ||YF(x)|| / radius at most [0.2605323 +/- 3.97e-8]
+  rowwise inclusion factor at most [0.2635232 +/- 4.56e-8]
+76 variables, 330 bits, radius 2^-190
+  norm of I-YJ(B) at most [7.873738e-48 +/- 2.30e-55]
+  ||YF(x)|| / radius at most [1.546776e-32 +/- 1.56e-39]
+  rowwise inclusion factor at most [1.546776e-32 +/- 1.49e-39]
+  fine box inside the box from the printed table
+  contact 1 with the opposite sign has height in (2.74120, 2.74121)
+  leading principal minors of -H exceed 0.147, 0.037, 0.003 at all 19 contacts
+  19 negative definite Hessians and 114 phase errors below 2^-175
+  level [3.067443262143628147667533644267388402457812 +/- 2.98e-43]
+  19 by 19 determinant of the Hermitian coordinates [-3.60005281701253e-6 +/- 7.65e-22]
+  leading 5 by 5 principal determinant of C [0.0345664347330402 +/- 2.95e-17]
+  phase determinant for first 5 contacts [-0.0564391333666367 +/- 3.16e-17] + [0.0918958382462035 +/- 2.26e-17]j
+  canonical 19 by 19 determinant [-0.895379985870298 +/- 4.02e-16]
+Global certificate, 80 bits
+  31 uniqueness boxes confirmed for 19 contacts
+  gauge 4, sign -1  R=7202 V=25886 G=13679 C=32 split=29223
+  gauge 4, sign +1  R=6013 V=11993 G=324 C=0 split=754
+  gauge 5, sign -1  R=7043 V=27580 G=13944 C=20 split=31011
+  gauge 5, sign +1  R=5818 V=12176 G=369 C=8 split=795
+  gauge 6, sign -1  R=8421 V=44285 G=16232 C=23 split=51385
+  gauge 6, sign +1  R=6302 V=12531 G=179 C=0 split=1436
+  334664 nodes, 220060 original leaves
+  220060 original leaves proved, 252 required subdivision
+  220312 terminal boxes after refinement, R=40799 V=137228 G=42202 C=83
+VERIFIED: exactly 19 maximizers with independent matrices.
+
+--- negative.py ---
+Rejected as expected: 114-variable center shifted by 1e-30
+Rejected as expected: nearly symmetric starting data
+Rejected as expected: a1 changed to 616 with the old seed
+Rejected as expected: unprotected contact 3 with hint R
+Rejected as expected: unprotected contact 3 with hint V
+Rejected as expected: unprotected contact 3 with hint G
+Rejected as expected: unprotected contact 3 with hint C
+Rejected as expected: cover generator with contact 1 omitted
+Rejected as expected: cover generator with contact 3 omitted
+Rejected as expected: cover generator with contact 12 omitted
+Rejected as expected: cover generator with contact 19 omitted
+All 11 negative tests passed.
+
+All requested checks passed.

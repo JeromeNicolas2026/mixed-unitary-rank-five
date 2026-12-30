@@ -1,0 +1,19 @@
+76 variables, 330 bits, radius 2^-39
+  norm of I-YJ(B) at most [0.02247548 +/- 3.00e-10]
+  ||YF(x)|| / radius at most [0.2605323 +/- 3.97e-8]
+  rowwise inclusion factor at most [0.2635232 +/- 4.56e-8]
+76 variables, 330 bits, radius 2^-190
+  norm of I-YJ(B) at most [7.873738e-48 +/- 2.30e-55]
+  ||YF(x)|| / radius at most [1.546776e-32 +/- 1.56e-39]
+  rowwise inclusion factor at most [1.546776e-32 +/- 1.49e-39]
+  fine box inside the box from the printed table
+  contact 1 with the opposite sign has height in (2.74120, 2.74121)
+  leading principal minors of -H exceed 0.147, 0.037, 0.003 at all 19 contacts
+  19 negative definite Hessians and 114 phase errors below 2^-175
+  level [3.067443262143628147667533644267388402457812 +/- 2.98e-43]
+18 angular derivatives, printed box, determinant: [386.7 +/- 0.0610]
+Closest relative boundary point of the facet omits contact 15.
+Hilbert-Schmidt distance within the facet: [6.6654852202452254949e-7 +/- 4.99e-27]
+Nearby symbol has rank 5 and a representation by 18 terms.
+Hilbert-Schmidt distance with moving phases: [6.9416493113012539811e-14 +/- 4.22e-34]
+Additional geometry checks passed.

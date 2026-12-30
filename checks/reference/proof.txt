@@ -1,0 +1,34 @@
+
+--- verify.py ---
+76 variables, 330 bits, radius 2^-39
+  norm of I-YJ(B) at most [0.02247548 +/- 3.00e-10]
+  ||YF(x)|| / radius at most [0.2605323 +/- 3.97e-8]
+  rowwise inclusion factor at most [0.2635232 +/- 4.56e-8]
+76 variables, 330 bits, radius 2^-190
+  norm of I-YJ(B) at most [7.873738e-48 +/- 2.30e-55]
+  ||YF(x)|| / radius at most [1.546776e-32 +/- 1.56e-39]
+  rowwise inclusion factor at most [1.546776e-32 +/- 1.49e-39]
+  fine box inside the box from the printed table
+  contact 1 with the opposite sign has height in (2.74120, 2.74121)
+  leading principal minors of -H exceed 0.147, 0.037, 0.003 at all 19 contacts
+  19 negative definite Hessians and 114 phase errors below 2^-175
+  level [3.067443262143628147667533644267388402457812 +/- 2.98e-43]
+  19 by 19 determinant of the Hermitian coordinates [-3.60005281701253e-6 +/- 7.65e-22]
+  leading 5 by 5 principal determinant of C [0.0345664347330402 +/- 2.95e-17]
+  phase determinant for first 5 contacts [-0.0564391333666367 +/- 3.16e-17] + [0.0918958382462035 +/- 2.26e-17]j
+  canonical 19 by 19 determinant [-0.895379985870298 +/- 4.02e-16]
+Global certificate, 80 bits
+  31 uniqueness boxes confirmed for 19 contacts
+  all 31 scaled contraction bounds are below 0.66 without subdivision
+  gauge 4, sign -1  R=7202 V=25886 G=13679 C=32 split=29223
+  gauge 4, sign +1  R=6013 V=11993 G=324 C=0 split=754
+  gauge 5, sign -1  R=7043 V=27580 G=13944 C=20 split=31011
+  gauge 5, sign +1  R=5818 V=12176 G=369 C=8 split=795
+  gauge 6, sign -1  R=8421 V=44285 G=16232 C=23 split=51385
+  gauge 6, sign +1  R=6302 V=12531 G=179 C=0 split=1436
+  334664 nodes, 220060 original leaves
+  220060 original leaves proved, 252 required subdivision
+  220312 terminal boxes after refinement, R=40799 V=137228 G=42202 C=83
+VERIFIED: exactly 19 maximizers with independent matrices.
+
+All requested checks passed.
