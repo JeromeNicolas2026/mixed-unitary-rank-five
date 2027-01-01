@@ -1,0 +1,25 @@
+{
+  "title": "The maximum mixed-unitary rank at Choi rank five is nineteen",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Nicolas, Jérôme",
+      "affiliation": "Lycée Saint Charles, Marseille, France",
+      "orcid": "0009-0000-8574-8103"
+    }
+  ],
+  "description": "<p>We prove that the maximum mixed-unitary rank of a quantum channel of Choi rank five is nineteen. The example is a Schur multiplier on six-by-six matrices. Its construction uses a Hermitian form with exactly nineteen maximizing configurations of a closed, labeled hexagon. The associated phase matrices are linearly independent. Every integer from five to nineteen occurs as a mixed-unitary rank at Choi rank five in every matrix size at least six.</p><p>This archive contains the preprint (manuscript v03a, 30 December 2026), the LaTeX source, the verification scripts, the certificate data and the reference outputs. The proof is computer-assisted. Reproduction instructions are in README.md and checks/README.md.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "quantum channels",
+    "mixed-unitary rank",
+    "Choi rank",
+    "Schur multipliers",
+    "polygon spaces",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ]
+}
